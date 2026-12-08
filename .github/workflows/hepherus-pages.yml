@@ -1,0 +1,91 @@
+# S764 R3 (D-3431) — publishes the customer's website to GitHub Pages so they can see each finished part (the preview).
+#
+# DESTINATION: <customer repo>/.github/workflows/hepherus-pages.yml — written at setup by the customer's own Claude
+# (copied VERBATIM from .claude/hepherus-pages.yml) and CHECKSUM-VERIFIED by the connector, like the check caller.
+# Needs step 7 of the GitHub settings steps: Settings → Pages → Source "GitHub Actions".
+#
+# Publishes only for a push to the repository's DEFAULT branch (a part GitHub merged after the Hepherus check) or by
+# hand; a push to any other branch starts a run whose jobs are skipped. The concurrency group is keyed on the branch,
+# so such a run never cancels the default branch's publish in progress (S764 R3 reviewer B1).
+# What it publishes (S764 R3b, Strategy S787 §1), decided on every run:
+#   - package.json AND a lockfile (package-lock.json or npm-shrinkwrap.json): the project's own `npm ci` and
+#     `npm run build`, published from `out/` (the static export the build jobs configure, with the base path GitHub
+#     Pages serves the repository under, D-3414);
+#   - otherwise, index.html at the repository root: a plain static site, copied by an ALLOWLIST (S764 R3c, Strategy
+#     S788 §1; a preview is public, so the copy fails closed): only files ending .html .htm .css .js .mjs .png .jpg
+#     .jpeg .gif .svg .webp .avif .ico .woff .woff2 .ttf .otf .webmanifest, plus robots.txt and sitemap.xml at the
+#     root. Never copied, at ANY depth: a file or folder whose name starts with a dot (.git, .github, .env*, .claude,
+#     ...) and the folders design, docs, node_modules and scripts. Names are matched in any letter case (Docs/,
+#     photo.JPG). Every other file (.md, .json, .yml, .pem, ...) is left out by the allowlist; symbolic links are not
+#     copied;
+#   - otherwise (no page yet): nothing, and the run succeeds.
+# A package.json without a lockfile is never built (`npm ci` needs one): the static rule above applies instead.
+
+name: Hepherus website preview
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: hepherus-pages-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    outputs:
+      present: ${{ steps.app.outputs.present }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: app
+        run: |
+          if [ -f package.json ] && { [ -f package-lock.json ] || [ -f npm-shrinkwrap.json ]; }; then mode=npm
+          elif [ -f index.html ]; then mode=static
+          else mode=none
+          fi
+          echo "mode=$mode" >> "$GITHUB_OUTPUT"
+          if [ "$mode" = none ]; then echo "present=no" >> "$GITHUB_OUTPUT"; else echo "present=yes" >> "$GITHUB_OUTPUT"; fi
+      - if: steps.app.outputs.mode == 'npm'
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - if: steps.app.outputs.mode == 'npm'
+        run: npm ci
+      - if: steps.app.outputs.mode == 'npm'
+        run: npm run build
+      - if: steps.app.outputs.mode == 'static'
+        run: |
+          set -euo pipefail
+          site="$RUNNER_TEMP/hepherus-site"
+          mkdir -p "$site"
+          find . -mindepth 1 \( -name '.*' -o -type d \( -iname design -o -iname docs -o -iname node_modules -o -iname scripts \) \) -prune -o -type f \( -iname '*.html' -o -iname '*.htm' -o -iname '*.css' -o -iname '*.js' -o -iname '*.mjs' -o -iname '*.png' -o -iname '*.jpg' -o -iname '*.jpeg' -o -iname '*.gif' -o -iname '*.svg' -o -iname '*.webp' -o -iname '*.avif' -o -iname '*.ico' -o -iname '*.woff' -o -iname '*.woff2' -o -iname '*.ttf' -o -iname '*.otf' -o -iname '*.webmanifest' -o -ipath ./robots.txt -o -ipath ./sitemap.xml \) -print0 |
+            while IFS= read -r -d '' f; do mkdir -p "$site/$(dirname "$f")"; cp "$f" "$site/$f"; done
+      - if: steps.app.outputs.present == 'yes'
+        uses: actions/configure-pages@v5
+      - if: steps.app.outputs.mode == 'npm'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: out
+      - if: steps.app.outputs.mode == 'static'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ${{ runner.temp }}/hepherus-site
+
+  deploy:
+    needs: build
+    if: needs.build.outputs.present == 'yes'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

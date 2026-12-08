@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Heading, Body } from '../core/ui';
+import { Body } from '../core/ui';
 
 // Our Breads page (design/pan-de-luna-our-breads-page-wireframe.svg and -wireframe-2.svg).
 // Navbar and footer come from the shell in App.tsx, so this page returns only the header and the card grid.
@@ -11,23 +11,23 @@ const MAX_QTY = 10;
 const breads = [
   {
     name: 'Pan de Masa Madre',
-    description: 'Our classic sourdough, slow-fermented for 24 hours for a deep, tangy flavour.',
+    description: 'Classic sourdough with a chewy crumb and golden crust. Fermented 24h.',
   },
   {
     name: 'Hogaza de Centeno',
-    description: 'Dense rye loaf with seeds, earthy and rich — perfect with aged cheese.',
+    description: 'Dense rye loaf with earthy flavour and thick crust. Slow cold proof.',
   },
   {
     name: 'Barra de Espelta',
-    description: 'Light spelt baguette, slightly nutty, with a crisp golden crust.',
+    description: 'Light spelt baguette, crisp exterior with mild nutty notes inside.',
   },
   {
     name: 'Pan de Nueces',
-    description: 'Walnut loaf with hints of honey, ideal for breakfast or dessert boards.',
+    description: 'Walnut loaf with deep caramel tones and a crunchy crust. Honey glazed.',
   },
   {
     name: 'Focaccia de Romero',
-    description: 'Olive-oil focaccia topped with fresh rosemary and sea salt flakes.',
+    description: 'Olive oil focaccia with rosemary and flaked sea salt. Pillowy texture.',
   },
 ];
 
@@ -99,8 +99,10 @@ export default function OurBreadsPage() {
   return (
     <div className="flex flex-col">
       <section className="bg-accent/20 px-token-md py-token-lg flex flex-col items-center gap-token-sm text-center">
-        <Heading>Our Breads</Heading>
-        <Body>Handmade every morning, baked fresh in our Madrid oven.</Body>
+        <h1 className="font-heading text-app-text text-3xl font-bold max-w-3xl">
+          Handmade bread, baked fresh every morning in the heart of Madrid
+        </h1>
+        <Body>Handcrafted slowly, baked with love — reserve your loaf for the week</Body>
       </section>
 
       <div className="w-full max-w-screen-lg mx-auto px-6 py-token-lg">

@@ -1,8 +1,8 @@
 // AVAILABLE TOKEN CLASSES (use these in page components):
-// bg-bg        — cream background #FDF6EC
-// bg-primary   — terracotta #C0613A
-// bg-accent    — warm sand #E8C99A
-// text-app-text — dark brown #3B1F0E
+// bg-bg        — cream background
+// bg-primary   — terracotta
+// bg-accent    — warm sand
+// text-app-text — dark brown
 // text-primary — terracotta
 // text-bg      — cream (on dark bg)
 // font-heading — Playfair Display

@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import { Heading, Body } from '../core/ui';
+import { Body } from '../core/ui';
 
 // Contact page (design/pan-de-luna-contact-page-wireframe.svg). Navbar and footer come from the shell in App.tsx.
 // No form, no backend: purely informational.
@@ -44,11 +44,11 @@ export default function ContactPage() {
   return (
     <div className="flex flex-col">
       <section className="bg-accent/20 px-token-md py-token-lg flex flex-col items-center gap-token-sm text-center">
-        <Heading>Contact</Heading>
-        <Body>Come find us in the heart of Madrid.</Body>
+        <h1 className="font-heading text-app-text text-3xl font-bold">Come find us in the heart of Madrid.</h1>
+        <Body>Placeholder: short welcome line for visitors</Body>
       </section>
 
-      <div className="max-w-xl mx-auto w-full px-token-md py-token-lg flex flex-col gap-token-lg">
+      <div className="max-w-150 mx-auto w-full px-token-md py-token-lg flex flex-col gap-token-lg">
         <address className="not-italic bg-bg rounded-token shadow-token border border-accent">
           <ul className="divide-y divide-accent">
             <li className="flex items-center gap-token-md p-token-md">

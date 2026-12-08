@@ -34,5 +34,5 @@ jobs:
       ingest_url: https://api.hepherus.com/connector/checks/ingest
       # S12 §2 R5 — the PROJECT BINDING CODE Hepherus issued for this project at setup (an identifier, not a secret or
       # a credential). The first check that carries it from this repository connects the project; it is ignored after.
-      binding_code: REPLACE_WITH_BINDING_CODE
+      binding_code: e9868fd66c12c763fc0969dac31accc7
       # styling_path / settings_template_path default in the reusable workflow; override per project at setup.

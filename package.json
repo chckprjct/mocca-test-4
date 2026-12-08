@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",
-    "start": "npx --no-install serve dist -p 3000 -s",
+    "start": "vite preview",
     "test": "vitest run",
     "look": "playwright test tests/look.spec.ts"
   },
@@ -16,7 +16,7 @@
   },
   "devDependencies": {
     "typescript": "7.0.2",
-    "vite": "7.0.4",
+    "vite": "7.3.8",
     "@vitejs/plugin-react": "4.5.2",
     "tailwindcss": "4.3.5",
     "@tailwindcss/vite": "4.3.5",
@@ -24,7 +24,7 @@
     "@types/react-dom": "19.1.6",
     "@types/node": "26.6.7",
     "vitest": "5.1.1",
-    "postcss": "8.5.3",
+    "postcss": "8.5.34",
     "@tailwindcss/postcss": "4.3.5",
     "@playwright/test": "1.65.0"
   }

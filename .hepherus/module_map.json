@@ -1,0 +1,66 @@
+{
+  "doors": [
+    {
+      "entry_points": [
+        "Heading",
+        "Body",
+        "Button",
+        "NavLink",
+        "PageWrapper"
+      ],
+      "file": "src/core/ui.tsx",
+      "job": "styling",
+      "module": "core"
+    },
+    {
+      "job": "data_access",
+      "not_applicable": "not applicable, because this is a fully static site — there is no database or external data source"
+    },
+    {
+      "job": "messages",
+      "not_applicable": "not applicable, because the site sends no emails, notifications or messages — it has no contact form"
+    },
+    {
+      "job": "errors",
+      "not_applicable": "not applicable, because this is a static site with no server, no API calls and no runtime errors to handle"
+    },
+    {
+      "job": "formatting",
+      "not_applicable": "not applicable, because the site displays no dynamic data that requires formatting — all content is static text"
+    },
+    {
+      "job": "auth",
+      "not_applicable": "not applicable, because there is no login, no user accounts and no access control"
+    },
+    {
+      "job": "config",
+      "not_applicable": "not applicable, because there are no feature flags, environment configs or runtime settings — the site is fully static"
+    },
+    {
+      "job": "logging",
+      "not_applicable": "not applicable, because there is no server and no runtime to log — it is a static public site"
+    }
+  ],
+  "modules": [
+    {
+      "folder": "src/core",
+      "name": "core",
+      "purpose": "Design tokens, UI kit primitives (Heading, Body, Button, NavLink, PageWrapper) and shared layout — the single source of style for the whole site"
+    },
+    {
+      "folder": "src/features/home",
+      "name": "home",
+      "purpose": "Home page — hero section with bakery name, tagline and navigation"
+    },
+    {
+      "folder": "src/features/breads",
+      "name": "breads",
+      "purpose": "Our Breads page — card grid listing the bakery's bread offerings"
+    },
+    {
+      "folder": "src/features/contact",
+      "name": "contact",
+      "purpose": "Contact page — address, phone number and opening hours"
+    }
+  ]
+}

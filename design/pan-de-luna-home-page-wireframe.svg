@@ -1,0 +1,171 @@
+<svg viewBox="0 0 1200 900" width="1200" height="900" xmlns="http://www.w3.org/2000/svg" font-family="Georgia, serif">
+
+  <!-- Background -->
+  <rect width="1200" height="900" fill="#FAF3E0"/>
+
+  <!-- Screen Title -->
+  <text x="10" y="18" font-size="11" fill="#888" font-family="Arial, sans-serif">Pan de Luna — Home Page Wireframe (Desktop)</text>
+
+  <!-- ══════════════════════════════════════════════════════
+       SECTION 1: NAVBAR
+  ══════════════════════════════════════════════════════ -->
+  <rect x="0" y="22" width="1200" height="60" fill="#E8E0D0" stroke="#BDBDBD" stroke-width="1.5"/>
+  <!-- Label -->
+  <text x="8" y="37" font-size="10" fill="#888" font-family="Arial, sans-serif">[NAVBAR — sticky, full width]</text>
+  <text x="8" y="49" font-size="9" fill="#999" font-family="Arial, sans-serif">User: navigates to other sections</text>
+
+  <!-- Logo -->
+  <text x="40" y="60" font-size="20" fill="#3B2010" font-weight="bold" font-family="Georgia, serif">Pan de Luna</text>
+
+  <!-- Nav Links -->
+  <!-- Home (active) -->
+  <text x="820" y="58" font-size="14" fill="#3B2010" font-family="Georgia, serif">Home</text>
+  <line x1="820" y1="62" x2="856" y2="62" stroke="#C0522A" stroke-width="2"/>
+
+  <text x="900" y="58" font-size="14" fill="#3B2010" font-family="Georgia, serif">Our Breads</text>
+
+  <text x="1020" y="58" font-size="14" fill="#3B2010" font-family="Georgia, serif">Contact</text>
+
+  <!-- Hamburger icon (mobile indicator, greyed out at this breakpoint) -->
+  <rect x="1140" y="38" width="28" height="4" rx="2" fill="#BDBDBD"/>
+  <rect x="1140" y="47" width="28" height="4" rx="2" fill="#BDBDBD"/>
+  <rect x="1140" y="56" width="28" height="4" rx="2" fill="#BDBDBD"/>
+  <text x="1130" y="74" font-size="8" fill="#AAAAAA" font-family="Arial, sans-serif">(mobile only)</text>
+
+  <!-- Divider under navbar -->
+  <line x1="0" y1="82" x2="1200" y2="82" stroke="#BDBDBD" stroke-width="1"/>
+
+  <!-- ══════════════════════════════════════════════════════
+       SECTION 2: HERO
+  ══════════════════════════════════════════════════════ -->
+  <rect x="0" y="82" width="1200" height="380" fill="#EDE5D0" stroke="#BDBDBD" stroke-width="1.5"/>
+
+  <!-- Hero background image placeholder -->
+  <rect x="0" y="82" width="1200" height="380" fill="#D9CFBA" stroke="none"/>
+  <!-- Diagonal hatch lines to suggest background image -->
+  <line x1="0" y1="82" x2="1200" y2="462" stroke="#C9BFA8" stroke-width="0.8"/>
+  <line x1="0" y1="150" x2="1200" y2="530" stroke="#C9BFA8" stroke-width="0.8" opacity="0.5"/>
+  <line x1="0" y1="250" x2="950" y2="82" stroke="#C9BFA8" stroke-width="0.8" opacity="0.5"/>
+  <line x1="250" y1="462" x2="1200" y2="82" stroke="#C9BFA8" stroke-width="0.8" opacity="0.5"/>
+
+  <!-- Cream overlay -->
+  <rect x="0" y="82" width="1200" height="380" fill="#FAF3E0" opacity="0.72"/>
+
+  <!-- Section label -->
+  <text x="8" y="97" font-size="10" fill="#888" font-family="Arial, sans-serif">[HERO — full viewport height desktop / 70vh mobile]</text>
+  <text x="8" y="109" font-size="9" fill="#999" font-family="Arial, sans-serif">User: reads brand name + tagline, clicks CTA to browse breads</text>
+
+  <!-- Hero Heading -->
+  <text x="600" y="210" font-size="56" fill="#3B2010" text-anchor="middle" font-family="Georgia, serif" font-weight="bold">Pan de Luna</text>
+
+  <!-- Tagline -->
+  <text x="600" y="258" font-size="20" fill="#5C3D1E" text-anchor="middle" font-family="Georgia, serif" font-style="italic">Handcrafted sourdough &amp; pastries, baked with love in Madrid.</text>
+
+  <!-- CTA Button -->
+  <rect x="466" y="286" width="268" height="54" rx="27" fill="#C0522A"/>
+  <text x="600" y="319" font-size="17" fill="#FAF3E0" text-anchor="middle" font-family="Georgia, serif">See Our Breads →</text>
+  <text x="600" y="354" font-size="9" fill="#888" text-anchor="middle" font-family="Arial, sans-serif">[CTA button — terracotta bg, off-white text, rounded, links to Our Breads page]</text>
+
+  <!-- Optional hero image label -->
+  <rect x="20" y="400" width="220" height="22" rx="3" fill="#C9BFA8" opacity="0.6"/>
+  <text x="130" y="415" font-size="9" fill="#6B5A44" text-anchor="middle" font-family="Arial, sans-serif">Background: hero image + cream overlay</text>
+
+  <!-- Divider -->
+  <line x1="0" y1="462" x2="1200" y2="462" stroke="#BDBDBD" stroke-width="1"/>
+
+  <!-- ══════════════════════════════════════════════════════
+       SECTION 3: INTRO
+  ══════════════════════════════════════════════════════ -->
+  <rect x="0" y="462" width="1200" height="300" fill="#FAF3E0" stroke="#BDBDBD" stroke-width="1.5"/>
+
+  <!-- Section label -->
+  <text x="8" y="477" font-size="10" fill="#888" font-family="Arial, sans-serif">[INTRO SECTION — centred column, max-width ~700px, padded]</text>
+  <text x="8" y="489" font-size="9" fill="#999" font-family="Arial, sans-serif">User: reads bakery story / intro copy</text>
+
+  <!-- Max-width centred column indicator -->
+  <rect x="250" y="492" width="700" height="240" rx="4" fill="none" stroke="#BDBDBD" stroke-width="1" stroke-dasharray="6,4"/>
+  <text x="600" y="508" font-size="8" fill="#BBBBBB" text-anchor="middle" font-family="Arial, sans-serif">max-width: ~700px · centred</text>
+
+  <!-- Intro heading (optional small label) -->
+  <text x="600" y="542" font-size="20" fill="#3B2010" text-anchor="middle" font-family="Georgia, serif" font-weight="bold">Welcome to Pan de Luna</text>
+
+  <!-- Paragraph lines (placeholder copy) -->
+  <rect x="290" y="558" width="620" height="14" rx="3" fill="#D6CCB8"/>
+  <rect x="290" y="580" width="580" height="14" rx="3" fill="#D6CCB8"/>
+  <rect x="290" y="602" width="600" height="14" rx="3" fill="#D6CCB8"/>
+  <rect x="290" y="624" width="400" height="14" rx="3" fill="#D6CCB8"/>
+
+  <text x="600" y="655" font-size="10" fill="#AAA" text-anchor="middle" font-family="Arial, sans-serif">[Short introductory bakery copy — dark brown text, cream bg, generous top/bottom padding]</text>
+
+  <!-- Divider -->
+  <line x1="0" y1="762" x2="1200" y2="762" stroke="#BDBDBD" stroke-width="1"/>
+
+  <!-- ══════════════════════════════════════════════════════
+       SECTION 4: FOOTER
+  ══════════════════════════════════════════════════════ -->
+  <rect x="0" y="762" width="1200" height="60" fill="#C0522A" stroke="none"/>
+
+  <!-- Section label -->
+  <text x="8" y="775" font-size="10" fill="#FAF3E0" font-family="Arial, sans-serif">[FOOTER — full width, narrow, terracotta background]</text>
+  <text x="8" y="787" font-size="9" fill="#F0C8B0" font-family="Arial, sans-serif">User: reads address / contact info</text>
+
+  <!-- Footer text -->
+  <text x="600" y="800" font-size="14" fill="#FAF3E0" text-anchor="middle" font-family="Georgia, serif">Pan de Luna · Calle Mayor 10, Madrid</text>
+
+  <!-- ══════════════════════════════════════════════════════
+       MOBILE COMPANION WIREFRAME (small, top-right)
+  ══════════════════════════════════════════════════════ -->
+  <text x="870" y="478" font-size="10" fill="#888" font-family="Arial, sans-serif">Mobile view (collapsed):</text>
+  <rect x="870" y="484" width="200" height="400" rx="12" fill="#EDE5D0" stroke="#BDBDBD" stroke-width="1.5"/>
+
+  <!-- Mobile Navbar -->
+  <rect x="870" y="484" width="200" height="38" rx="0" fill="#E0D8C8" stroke="#BDBDBD" stroke-width="1"/>
+  <text x="882" y="507" font-size="10" fill="#3B2010" font-family="Georgia, serif" font-weight="bold">Pan de Luna</text>
+  <!-- Hamburger lines on mobile nav -->
+  <rect x="1046" y="494" width="16" height="3" rx="1" fill="#5C3D1E"/>
+  <rect x="1046" y="501" width="16" height="3" rx="1" fill="#5C3D1E"/>
+  <rect x="1046" y="508" width="16" height="3" rx="1" fill="#5C3D1E"/>
+
+  <!-- Mobile Hero -->
+  <rect x="870" y="522" width="200" height="160" fill="#D9CFBA"/>
+  <line x1="870" y1="522" x2="1070" y2="682" stroke="#C9BFA8" stroke-width="0.8"/>
+  <line x1="870" y1="600" x2="1070" y2="522" stroke="#C9BFA8" stroke-width="0.8" opacity="0.5"/>
+  <rect x="870" y="522" width="200" height="160" fill="#FAF3E0" opacity="0.72"/>
+  <text x="970" y="574" font-size="13" fill="#3B2010" text-anchor="middle" font-family="Georgia, serif" font-weight="bold">Pan de Luna</text>
+  <text x="970" y="592" font-size="7" fill="#5C3D1E" text-anchor="middle" font-family="Georgia, serif" font-style="italic">Handcrafted in Madrid.</text>
+  <rect x="916" y="604" width="108" height="30" rx="15" fill="#C0522A"/>
+  <text x="970" y="624" font-size="8" fill="#FAF3E0" text-anchor="middle" font-family="Georgia, serif">See Our Breads →</text>
+
+  <!-- Mobile Intro -->
+  <rect x="870" y="682" width="200" height="130" fill="#FAF3E0" stroke="#BDBDBD" stroke-width="0.8"/>
+  <text x="970" y="700" font-size="9" fill="#3B2010" text-anchor="middle" font-family="Georgia, serif" font-weight="bold">Welcome</text>
+  <rect x="886" y="708" width="158" height="8" rx="2" fill="#D6CCB8"/>
+  <rect x="886" y="722" width="140" height="8" rx="2" fill="#D6CCB8"/>
+  <rect x="886" y="736" width="150" height="8" rx="2" fill="#D6CCB8"/>
+  <rect x="886" y="750" width="100" height="8" rx="2" fill="#D6CCB8"/>
+
+  <!-- Mobile Footer -->
+  <rect x="870" y="812" width="200" height="38" rx="0" fill="#C0522A"/>
+  <text x="970" y="834" font-size="8" fill="#FAF3E0" text-anchor="middle" font-family="Georgia, serif">Pan de Luna · Calle Mayor 10</text>
+
+  <!-- Mobile label -->
+  <text x="970" y="895" font-size="9" fill="#AAA" text-anchor="middle" font-family="Arial, sans-serif">[single-column, hamburger nav, 70vh hero]</text>
+
+  <!-- ══════════════════════════════════════════════════════
+       ANNOTATION ARROWS / NOTES
+  ══════════════════════════════════════════════════════ -->
+  <!-- Annotation: active nav underline -->
+  <line x1="820" y1="68" x2="790" y2="90" stroke="#C0522A" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="680" y="98" font-size="9" fill="#C0522A" font-family="Arial, sans-serif">Active link: terracotta underline</text>
+
+  <!-- Annotation: CTA button -->
+  <line x1="600" y1="340" x2="600" y2="358" stroke="#888" stroke-width="1" stroke-dasharray="3,2"/>
+
+  <!-- Annotation: overlay note -->
+  <line x1="130" y1="400" x2="300" y2="380" stroke="#888" stroke-width="1" stroke-dasharray="3,2"/>
+
+  <!-- Annotation: max-width centred column -->
+  <line x1="250" y1="610" x2="230" y2="610" stroke="#BDBDBD" stroke-width="1"/>
+  <line x1="950" y1="610" x2="970" y2="610" stroke="#BDBDBD" stroke-width="1"/>
+
+</svg>

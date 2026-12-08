@@ -1,0 +1,164 @@
+<svg viewBox="0 0 1300 900" width="1300" height="900" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+
+  <!-- Background -->
+  <rect width="1300" height="900" fill="#f0ede8"/>
+
+  <!-- Screen title -->
+  <text x="10" y="18" font-size="11" fill="#888">Pan de Luna — Home Page Wireframe (REDRAW with CHANGED markers)</text>
+
+  <!-- ==================== DESKTOP VERSION ==================== -->
+  <text x="20" y="38" font-size="10" fill="#aaa">DESKTOP</text>
+
+  <!-- FULL-BLEED HERO (entire viewport) — CHANGED -->
+  <rect x="20" y="45" width="820" height="720" fill="#c8c8c8" stroke="#999" stroke-width="1.5"/>
+  <text x="430" y="405" font-size="13" fill="#888" text-anchor="middle">[Full-bleed hero image — covers entire viewport]</text>
+
+  <!-- CHANGED marker: Hero spans full page height -->
+  <rect x="20" y="45" width="820" height="720" fill="none" stroke="red" stroke-width="2" stroke-dasharray="8,4"/>
+  <rect x="22" y="47" width="130" height="16" fill="red"/>
+  <text x="27" y="58" font-size="10" fill="white" font-weight="bold">CHANGED: Full-height hero</text>
+
+  <!-- STICKY NAVBAR (transparent/tinted) -->
+  <rect x="20" y="45" width="820" height="48" fill="#333" fill-opacity="0.45" stroke="#666" stroke-width="1"/>
+  <text x="430" y="62" font-size="10" fill="#ddd" text-anchor="middle">Sticky Navbar — transparent/tinted overlay</text>
+  <!-- Logo -->
+  <text x="45" y="75" font-size="12" fill="#fff" font-weight="bold">Pan de Luna</text>
+  <!-- Nav links -->
+  <text x="560" y="75" font-size="11" fill="#eee">Menu</text>
+  <text x="620" y="75" font-size="11" fill="#eee">About</text>
+  <text x="680" y="75" font-size="11" fill="#eee">Order</text>
+  <text x="740" y="75" font-size="11" fill="#eee">Contact</text>
+  <!-- Underline for nav links -->
+  <line x1="555" y1="78" x2="805" y2="78" stroke="#aaa" stroke-width="0.5"/>
+
+  <!-- FROSTED OVERLAY BLOCK — CHANGED (intro text moved here) -->
+  <rect x="230" y="250" width="420" height="310" rx="6" fill="#222" fill-opacity="0.58" stroke="#777" stroke-width="1"/>
+
+  <!-- CHANGED marker: frosted overlay + intro moved in -->
+  <rect x="230" y="250" width="420" height="310" rx="6" fill="none" stroke="red" stroke-width="2" stroke-dasharray="8,4"/>
+  <rect x="232" y="252" width="175" height="16" fill="red"/>
+  <text x="237" y="263" font-size="10" fill="white" font-weight="bold">CHANGED: Intro moved into hero</text>
+
+  <!-- Bakery name heading -->
+  <text x="440" y="310" font-size="30" fill="#ffffff" text-anchor="middle" font-weight="bold">Pan de Luna</text>
+
+  <!-- Tagline (italic) -->
+  <text x="440" y="340" font-size="14" fill="#e8ddd0" text-anchor="middle" font-style="italic">Handmade bread, baked fresh every morning</text>
+
+  <!-- Divider -->
+  <line x1="320" y1="352" x2="560" y2="352" stroke="#aaa" stroke-width="0.8"/>
+
+  <!-- Intro paragraph placeholder text bars — CHANGED -->
+  <rect x="285" y="365" width="310" height="9" rx="2" fill="#aaa" fill-opacity="0.7"/>
+  <rect x="285" y="382" width="290" height="9" rx="2" fill="#aaa" fill-opacity="0.7"/>
+  <rect x="285" y="399" width="300" height="9" rx="2" fill="#aaa" fill-opacity="0.7"/>
+  <rect x="285" y="416" width="260" height="9" rx="2" fill="#aaa" fill-opacity="0.7"/>
+  <text x="440" y="460" font-size="9" fill="#ccc" text-anchor="middle">[Intro paragraph — 4 lines placeholder]</text>
+
+  <!-- CHANGED marker: intro text bars -->
+  <rect x="280" y="358" width="320" height="80" fill="none" stroke="red" stroke-width="1.5" stroke-dasharray="6,3"/>
+  <rect x="282" y="360" width="145" height="13" fill="red"/>
+  <text x="286" y="370" font-size="9" fill="white" font-weight="bold">CHANGED: Intro text in overlay</text>
+
+  <!-- CTA Button -->
+  <rect x="355" y="478" width="170" height="38" rx="4" fill="#b05a3a" stroke="#8c3f22" stroke-width="1"/>
+  <text x="440" y="502" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">See Our Breads →</text>
+
+  <!-- REMOVED SECTION marker -->
+  <rect x="22" y="600" width="260" height="50" fill="none" stroke="red" stroke-width="2" stroke-dasharray="8,4"/>
+  <rect x="24" y="602" width="210" height="14" fill="red"/>
+  <text x="28" y="613" font-size="9" fill="white" font-weight="bold">CHANGED: Former intro section removed</text>
+  <text x="155" y="635" font-size="10" fill="#bbb" text-anchor="middle">[Separate intro section — REMOVED]</text>
+  <line x1="22" y1="600" x2="282" y2="650" stroke="red" stroke-width="1" stroke-dasharray="4,3"/>
+  <line x1="282" y1="600" x2="22" y2="650" stroke="red" stroke-width="1" stroke-dasharray="4,3"/>
+
+  <!-- TERRACOTTA FOOTER -->
+  <rect x="20" y="765" width="820" height="52" fill="#b05a3a" stroke="#8c3f22" stroke-width="1"/>
+  <text x="430" y="787" font-size="11" fill="#fff" text-anchor="middle" font-weight="bold">Footer — Terracotta</text>
+  <text x="430" y="806" font-size="10" fill="#f0d0c0" text-anchor="middle">123 Moonrise Lane, Barcelona, Spain  |  hello@pandedluna.com  |  +34 600 000 000</text>
+
+  <!-- Label: footer below hero -->
+  <text x="430" y="830" font-size="9" fill="#aaa" text-anchor="middle">↑ narrow terracotta footer sits below the full-viewport hero</text>
+
+  <!-- ==================== MOBILE VERSION ==================== -->
+  <text x="880" y="38" font-size="10" fill="#aaa">MOBILE</text>
+
+  <!-- Mobile frame -->
+  <rect x="880" y="45" width="310" height="620" rx="10" fill="#ddd" stroke="#999" stroke-width="2"/>
+
+  <!-- Mobile full-bleed hero -->
+  <rect x="880" y="45" width="310" height="570" rx="10" fill="#b8b8b8" stroke="#999" stroke-width="1"/>
+  <text x="1035" y="340" font-size="10" fill="#888" text-anchor="middle">[Full-bleed hero image]</text>
+
+  <!-- CHANGED marker: mobile hero full height -->
+  <rect x="880" y="45" width="310" height="570" rx="10" fill="none" stroke="red" stroke-width="2" stroke-dasharray="6,3"/>
+  <rect x="882" y="47" width="145" height="14" fill="red"/>
+  <text x="886" y="58" font-size="9" fill="white" font-weight="bold">CHANGED: Full-height hero</text>
+
+  <!-- Mobile sticky nav -->
+  <rect x="880" y="45" width="310" height="42" rx="6" fill="#333" fill-opacity="0.5" stroke="#666" stroke-width="1"/>
+  <text x="920" y="62" font-size="10" fill="#fff" font-weight="bold">Pan de Luna</text>
+  <!-- Hamburger icon -->
+  <line x1="1155" y1="58" x2="1175" y2="58" stroke="#fff" stroke-width="2.5"/>
+  <line x1="1155" y1="65" x2="1175" y2="65" stroke="#fff" stroke-width="2.5"/>
+  <line x1="1155" y1="72" x2="1175" y2="72" stroke="#fff" stroke-width="2.5"/>
+  <text x="1035" y="80" font-size="8" fill="#ccc" text-anchor="middle">Hamburger Nav</text>
+
+  <!-- Mobile frosted overlay -->
+  <rect x="910" y="195" width="250" height="295" rx="5" fill="#222" fill-opacity="0.60" stroke="#777" stroke-width="1"/>
+
+  <!-- CHANGED marker: mobile overlay -->
+  <rect x="910" y="195" width="250" height="295" rx="5" fill="none" stroke="red" stroke-width="2" stroke-dasharray="6,3"/>
+  <rect x="912" y="197" width="145" height="13" fill="red"/>
+  <text x="916" y="207" font-size="8.5" fill="white" font-weight="bold">CHANGED: Intro in overlay</text>
+
+  <!-- Mobile heading -->
+  <text x="1035" y="245" font-size="18" fill="#fff" text-anchor="middle" font-weight="bold">Pan de Luna</text>
+
+  <!-- Mobile tagline -->
+  <text x="1035" y="265" font-size="9" fill="#e8ddd0" text-anchor="middle" font-style="italic">Handmade bread, baked fresh every morning</text>
+
+  <!-- Mobile divider -->
+  <line x1="960" y1="274" x2="1110" y2="274" stroke="#aaa" stroke-width="0.7"/>
+
+  <!-- Mobile intro text bars -->
+  <rect x="930" y="284" width="210" height="8" rx="2" fill="#aaa" fill-opacity="0.7"/>
+  <rect x="930" y="298" width="195" height="8" rx="2" fill="#aaa" fill-opacity="0.7"/>
+  <rect x="930" y="312" width="200" height="8" rx="2" fill="#aaa" fill-opacity="0.7"/>
+  <rect x="930" y="326" width="180" height="8" rx="2" fill="#aaa" fill-opacity="0.7"/>
+  <text x="1035" y="350" font-size="8" fill="#bbb" text-anchor="middle">[Intro paragraph]</text>
+
+  <!-- Mobile CTA -->
+  <rect x="968" y="362" width="134" height="34" rx="4" fill="#b05a3a" stroke="#8c3f22" stroke-width="1"/>
+  <text x="1035" y="384" font-size="11" fill="#fff" text-anchor="middle" font-weight="bold">See Our Breads →</text>
+
+  <!-- Mobile footer -->
+  <rect x="880" y="574" width="310" height="45" rx="6" fill="#b05a3a" stroke="#8c3f22" stroke-width="1"/>
+  <text x="1035" y="593" font-size="9" fill="#fff" text-anchor="middle" font-weight="bold">Footer — Terracotta</text>
+  <text x="1035" y="609" font-size="8" fill="#f0d0c0" text-anchor="middle">123 Moonrise Lane, Barcelona</text>
+
+  <!-- Legend -->
+  <rect x="880" y="640" width="310" height="80" rx="4" fill="#fff" stroke="#ccc" stroke-width="1"/>
+  <text x="1035" y="658" font-size="10" fill="#444" text-anchor="middle" font-weight="bold">CHANGE LEGEND</text>
+  <rect x="893" y="665" width="30" height="10" fill="none" stroke="red" stroke-width="1.5" stroke-dasharray="4,2"/>
+  <text x="930" y="674" font-size="9" fill="#333">= Changed area (from prev. version)</text>
+  <text x="893" y="692" font-size="9" fill="#333">① Hero now spans full viewport height</text>
+  <text x="893" y="705" font-size="9" fill="#333">② Intro text moved into hero frosted overlay</text>
+  <text x="893" y="718" font-size="9" fill="#333">③ Former separate intro section removed</text>
+
+  <!-- Annotations on desktop -->
+  <!-- Arrow pointing to navbar -->
+  <line x1="850" y1="68" x2="870" y2="68" stroke="#444" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="855" y="62" font-size="8" fill="#444">Transparent sticky nav</text>
+
+  <line x1="850" y1="400" x2="870" y2="400" stroke="#444" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="852" y="394" font-size="8" fill="#444">Frosted overlay</text>
+  <text x="852" y="405" font-size="8" fill="#444">+ centred text stack</text>
+
+  <line x1="850" y1="497" x2="860" y2="497" stroke="#444" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="853" y="492" font-size="8" fill="#444">CTA — terracotta</text>
+
+  <line x1="850" y1="790" x2="860" y2="790" stroke="#444" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="853" y="785" font-size="8" fill="#444">Footer — terracotta</text>
+
+</svg>

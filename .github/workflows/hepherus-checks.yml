@@ -1,0 +1,38 @@
+# T798 — the THIN caller workflow for the CUSTOMER's repo.
+#
+# DESTINATION: <customer repo>/.github/workflows/hepherus-checks.yml — written at setup by the customer's own
+# Claude at Mocca's instruction, and CHECKSUM-VERIFIED by the connector (Coding_Connector_Scope.md §5 step 4;
+# T797 §A-2). It is deliberately MINIMAL: it only calls Hepherus's published reusable workflow, PINNED BY
+# COMMIT. All check logic lives in the reusable workflow (Hepherus-Forge/checks), never here, so the file the
+# customer holds is tiny and its checksum is stable.
+#
+# Triggers (Coding_Connector_Scope §8 as amended by D-3430 / R2): EVERY push, the default branch included, and
+# every pull request. A push to main is how Hepherus learns from GitHub itself that a part was merged: the pinned
+# check (4048af48, proven D-3444) records the merge commit and its parents on a main push (the verified merge link).
+#
+# ⚠️ THE PIN: the '@<sha>' below is an ALLOWED commit of Hepherus-Forge/checks. The server's OIDC verifier
+# accepts ONLY job_workflow_ref values pinned to a sha in its allowed set (HEPHERUS_CHECKS_ALLOWED_SHAS), so a
+# branch ref (e.g. @main) or an unlisted sha is REJECTED server-side. Replace the placeholder with the real
+# pinned commit at setup; a drift in this file is detected-after (it lives in the customer's editable repo —
+# observable, not tamper-proof, same posture as the settings file, Scope §8 / T797 ruling (e)).
+
+name: Hepherus checks
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  id-token: write      # the caller must grant id-token:write so the reusable workflow can mint the OIDC token
+  contents: read
+
+jobs:
+  hepherus-checks:
+    # Pinned by commit (REPLACE_WITH_PINNED_SHA is set at setup to an allowed Hepherus-Forge/checks commit).
+    uses: Hepherus-Forge/checks/.github/workflows/hepherus-checks.yml@4048af48e42b3342171178eae483e5d35cf75283
+    with:
+      ingest_url: https://api.hepherus.com/connector/checks/ingest
+      # S12 §2 R5 — the PROJECT BINDING CODE Hepherus issued for this project at setup (an identifier, not a secret or
+      # a credential). The first check that carries it from this repository connects the project; it is ignored after.
+      binding_code: e9868fd66c12c763fc0969dac31accc7
+      # styling_path / settings_template_path default in the reusable workflow; override per project at setup.

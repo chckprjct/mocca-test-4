@@ -4,3 +4,4 @@ look/
 test-results/
 dist/
 out/
+node_modules/

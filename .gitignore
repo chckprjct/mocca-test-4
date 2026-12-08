@@ -1,2 +1,6 @@
 .hepherus/COMMIT_MSG
 PROJECT_LOG.md
+look/
+test-results/
+dist/
+out/
